@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <p align="center">
-  <img src="./banner.svg" alt="Lê Phước Lộc Banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/LePhuocLoc184/lephuocloc184/main/banner.svg?v=2" alt="Lê Phước Lộc Banner" width="100%" />
 </p>
 
 <!-- Typing Effect -->
