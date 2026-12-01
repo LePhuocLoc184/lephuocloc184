@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=200&section=header&text=Lê%20Phước%20Lộc&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Second-year%20IT%20Student%20at%20PTIT%20%7C%20Aspiring%20FullStack%20%26%20Game%20Developer&descAlignY=60&descSize=16" width="100%" />
+  <img src="./banner.svg" alt="Lê Phước Lộc Banner" width="100%" />
 </p>
 
 <!-- Typing Effect -->
@@ -63,8 +63,6 @@
 | **[GeoSOS-VietNam](https://github.com/GeoSOS-VietNam)** | Emergency support and geographic mapping platform. | `React` `FastAPI` `PostgreSQL` |
 | **CodeDuel AI** | Competitive coding web platform with real-time leaderboard and AI-assisted evaluation. | `React` `TypeScript` `Python FastAPI` |
 | **Word Duel** | Full-stack multiplayer word game containerized with Docker. | `Vite` `FastAPI` `PostgreSQL` `Redis` |
-
-*(💡 Bạn có thể thay link hoặc chỉnh sửa mô tả các dự án trên cho khớp với repo trên GitHub của bạn)*
 
 ---
 
