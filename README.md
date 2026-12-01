@@ -32,8 +32,8 @@
 
 <h3 align="left">GitHub Stats:</h3>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lephuocloc184&show_icons=true&theme=tokyonight&locale=en" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=lephuocloc184&show_icons=true&theme=tokyonight&locale=en&layout=compact" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lephuocloc184&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lephuocloc184&theme=tokyonight" alt="Top Languages" />
 </p>
 
 <p align="center">
